@@ -1,0 +1,70 @@
+name: Bug report
+description: Something in MongoQUI Community or MongoQUI doesn't work as expected.
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        This repository is public. Leave out connection strings, passwords, API keys and customer data.
+  - type: dropdown
+    id: app
+    attributes:
+      label: Which app?
+      options:
+        - MongoQUI Community (the free edition)
+        - MongoQUI (the full desktop or web app)
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Version, or browser for the web app
+      description: "Community shows its version in the status bar. The full desktop app shows it in its About window. For the web app, give your browser and its version, and roughly when you saw the problem."
+      placeholder: "e.g. 0.1.0, or Chrome 143 on 9 Dec at 14:30 IST"
+    validations:
+      required: true
+  - type: dropdown
+    id: platform
+    attributes:
+      label: Platform
+      options:
+        - macOS (Apple Silicon)
+        - macOS (Intel)
+        - Windows
+        - Linux (.deb)
+        - Linux (AppImage)
+        - Web (app.mongoqui.com)
+    validations:
+      required: true
+  - type: input
+    id: mongosh
+    attributes:
+      label: mongosh version
+      description: Only for MShell problems. Run `mongosh --version`.
+  - type: input
+    id: mongodb
+    attributes:
+      label: MongoDB version and deployment
+      placeholder: "e.g. 7.0, standalone"
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: What happened?
+      description: What did you expect, and what happened instead?
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      placeholder: |
+        1. Open ...
+        2. Click ...
+        3. See error ...
+    validations:
+      required: true
+  - type: textarea
+    id: extra
+    attributes:
+      label: Screenshots or error messages
+      description: Remove any sensitive data first.

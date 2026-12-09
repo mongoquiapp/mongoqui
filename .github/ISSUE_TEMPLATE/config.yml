@@ -1,0 +1,11 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Security vulnerability
+    url: https://www.mongoqui.com/security
+    about: Please report vulnerabilities privately to security@mongoqui.com, not in a public issue.
+  - name: Account, billing or licence (full MongoQUI app)
+    url: https://www.mongoqui.com/support
+    about: For help with your account, subscription or seats, contact support.
+  - name: Documentation
+    url: https://docs.mongoqui.com
+    about: Guides and how-tos for MongoQUI.
